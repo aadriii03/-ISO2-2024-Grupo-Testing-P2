@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Dec 05 11:08:37 CET 2024
+junit-4.12-sources.jar>central=
+junit-4.12.jar>central=
+junit-4.12.pom>central=

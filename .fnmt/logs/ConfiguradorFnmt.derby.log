@@ -1,0 +1,119 @@
+----------------------------------------------------------------
+Tue Nov 26 14:47:22 CET 2024:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-0193-68ba-0557-00003d4ccbca 
+on database directory C:\Users\Diego Gonzalez\.fnmt\ConfiguradorFnmt\FnmtKeysV2 with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@69930714 
+Loaded from file:/C:/Program%20Files/ConfiguradorFnmt/ConfiguradorFnmt/ConfiguradorFnmt.exe
+java.vendor=Eclipse Adoptium
+java.runtime.version=20.0.1+9
+user.dir=C:\WINDOWS\system32
+os.name=Windows 11
+os.arch=amd64
+os.version=10.0
+derby.system.home=C:\Users\Diego Gonzalez\.fnmt\ConfiguradorFnmt
+derby.stream.error.file=C:\Users\Diego Gonzalez\.fnmt\logs\ConfiguradorFnmt.derby.log
+Database Class Loader started - derby.database.classpath=''
+Tue Nov 26 14:47:23 CET 2024 Thread[#1,main,5,main] Cleanup action starting
+java.sql.SQLException: Database 'FnmtKeys' not found.
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:115)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:141)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:225)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:220)
+	at org.apache.derby.impl.jdbc.EmbedConnection.newSQLException(EmbedConnection.java:3208)
+	at org.apache.derby.impl.jdbc.EmbedConnection.handleDBNotFound(EmbedConnection.java:767)
+	at org.apache.derby.impl.jdbc.EmbedConnection.<init>(EmbedConnection.java:437)
+	at org.apache.derby.iapi.jdbc.InternalDriver.getNewEmbedConnection(InternalDriver.java:630)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:295)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:922)
+	at org.apache.derby.iapi.jdbc.AutoloadedDriver.connect(AutoloadedDriver.java:132)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.open(DerbyPrivateKeyDaoLegacy.java:63)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.initialize(DerbyPrivateKeyDaoLegacy.java:55)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.isKeyOnSmartcard(DerbyPrivateKeyDaoLegacy.java:179)
+	at es.gob.fnmt.cert.certrequest.AbstractOperation.doInstall(AbstractOperation.java:91)
+	at es.gob.fnmt.cert.certrequest.CertRequest.doInstall(CertRequest.java:330)
+	at es.gob.fnmt.cert.certrequest.CertRequest.main(CertRequest.java:200)
+Caused by: ERROR XJ004: Database 'FnmtKeys' not found.
+	at org.apache.derby.shared.common.error.StandardException.newException(StandardException.java:299)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.wrapArgsForTransportAcrossDRDA(SQLExceptionFactory.java:170)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:75)
+	... 18 more
+============= begin nested exception, level (1) ===========
+ERROR XJ004: Database 'FnmtKeys' not found.
+	at org.apache.derby.shared.common.error.StandardException.newException(StandardException.java:299)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.wrapArgsForTransportAcrossDRDA(SQLExceptionFactory.java:170)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:75)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:141)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:225)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:220)
+	at org.apache.derby.impl.jdbc.EmbedConnection.newSQLException(EmbedConnection.java:3208)
+	at org.apache.derby.impl.jdbc.EmbedConnection.handleDBNotFound(EmbedConnection.java:767)
+	at org.apache.derby.impl.jdbc.EmbedConnection.<init>(EmbedConnection.java:437)
+	at org.apache.derby.iapi.jdbc.InternalDriver.getNewEmbedConnection(InternalDriver.java:630)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:295)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:922)
+	at org.apache.derby.iapi.jdbc.AutoloadedDriver.connect(AutoloadedDriver.java:132)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.open(DerbyPrivateKeyDaoLegacy.java:63)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.initialize(DerbyPrivateKeyDaoLegacy.java:55)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.isKeyOnSmartcard(DerbyPrivateKeyDaoLegacy.java:179)
+	at es.gob.fnmt.cert.certrequest.AbstractOperation.doInstall(AbstractOperation.java:91)
+	at es.gob.fnmt.cert.certrequest.CertRequest.doInstall(CertRequest.java:330)
+	at es.gob.fnmt.cert.certrequest.CertRequest.main(CertRequest.java:200)
+============= end nested exception, level (1) ===========
+Cleanup action completed
+----------------------------------------------------------------
+Tue Nov 26 14:47:41 CET 2024:
+Shutting down instance a816c00e-0193-68ba-0557-00003d4ccbca on database directory C:\Users\Diego Gonzalez\.fnmt\ConfiguradorFnmt\FnmtKeysV2 with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@69930714 
+Tue Nov 26 14:47:41 CET 2024 Thread[#1,main,5,main] Cleanup action starting
+java.sql.SQLException: Database 'FnmtKeys' not found.
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:115)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:141)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:225)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:220)
+	at org.apache.derby.impl.jdbc.EmbedConnection.newSQLException(EmbedConnection.java:3208)
+	at org.apache.derby.impl.jdbc.EmbedConnection.handleDBNotFound(EmbedConnection.java:767)
+	at org.apache.derby.impl.jdbc.EmbedConnection.<init>(EmbedConnection.java:437)
+	at org.apache.derby.iapi.jdbc.InternalDriver.getNewEmbedConnection(InternalDriver.java:630)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:295)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:922)
+	at org.apache.derby.iapi.jdbc.AutoloadedDriver.connect(AutoloadedDriver.java:132)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.open(DerbyPrivateKeyDaoLegacy.java:63)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.initialize(DerbyPrivateKeyDaoLegacy.java:55)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.getPrivateKey(DerbyPrivateKeyDaoLegacy.java:96)
+	at es.gob.fnmt.cert.certrequest.AbstractOperation.doInstall(AbstractOperation.java:167)
+	at es.gob.fnmt.cert.certrequest.CertRequest.doInstall(CertRequest.java:330)
+	at es.gob.fnmt.cert.certrequest.CertRequest.main(CertRequest.java:200)
+Caused by: ERROR XJ004: Database 'FnmtKeys' not found.
+	at org.apache.derby.shared.common.error.StandardException.newException(StandardException.java:299)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.wrapArgsForTransportAcrossDRDA(SQLExceptionFactory.java:170)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:75)
+	... 18 more
+============= begin nested exception, level (1) ===========
+ERROR XJ004: Database 'FnmtKeys' not found.
+	at org.apache.derby.shared.common.error.StandardException.newException(StandardException.java:299)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.wrapArgsForTransportAcrossDRDA(SQLExceptionFactory.java:170)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:75)
+	at org.apache.derby.impl.jdbc.SQLExceptionFactory.getSQLException(SQLExceptionFactory.java:141)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:225)
+	at org.apache.derby.impl.jdbc.Util.generateCsSQLException(Util.java:220)
+	at org.apache.derby.impl.jdbc.EmbedConnection.newSQLException(EmbedConnection.java:3208)
+	at org.apache.derby.impl.jdbc.EmbedConnection.handleDBNotFound(EmbedConnection.java:767)
+	at org.apache.derby.impl.jdbc.EmbedConnection.<init>(EmbedConnection.java:437)
+	at org.apache.derby.iapi.jdbc.InternalDriver.getNewEmbedConnection(InternalDriver.java:630)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:295)
+	at org.apache.derby.iapi.jdbc.InternalDriver.connect(InternalDriver.java:922)
+	at org.apache.derby.iapi.jdbc.AutoloadedDriver.connect(AutoloadedDriver.java:132)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at java.sql/java.sql.DriverManager.getConnection(Unknown Source)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.open(DerbyPrivateKeyDaoLegacy.java:63)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.initialize(DerbyPrivateKeyDaoLegacy.java:55)
+	at es.gob.fnmt.cert.certrequest.DerbyPrivateKeyDaoLegacy.getPrivateKey(DerbyPrivateKeyDaoLegacy.java:96)
+	at es.gob.fnmt.cert.certrequest.AbstractOperation.doInstall(AbstractOperation.java:167)
+	at es.gob.fnmt.cert.certrequest.CertRequest.doInstall(CertRequest.java:330)
+	at es.gob.fnmt.cert.certrequest.CertRequest.main(CertRequest.java:200)
+============= end nested exception, level (1) ===========
+Cleanup action completed
